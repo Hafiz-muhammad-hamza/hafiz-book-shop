@@ -4,7 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hafiz Book Depo</title>
+    <meta name="description"
+        content="Discover school books, stationery and more at Hafiz Book Depo. Quality books at affordable prices, delivered across Pakistan.">
+    <meta name="theme-color" content="#f7f5ef">
+    <title>Hafiz Book Depo | Books, Stationery & More</title>
     <link rel="stylesheet" href="style.css">
     <link rel="shortcut icon"
         href="https://png.pngtree.com/png-vector/20240515/ourmid/pngtree-open-book-logo-png-image_12467719.png"
@@ -14,39 +17,55 @@
 
 <body>
 
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="interaction-toast" role="status" aria-live="polite"></div>
+    <dialog class="image-lightbox" aria-label="Image preview">
+        <button class="lightbox-close" type="button" aria-label="Close image preview">
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+        <img class="lightbox-image" alt="">
+        <p class="lightbox-caption"></p>
+    </dialog>
 
 
     <!-- ================================================== NAV ================================================== -->
 
-    <nav>
+    <nav class="site-nav" aria-label="Main navigation">
 
-        <div class="hafiz">
+        <a class="hafiz" href="#home" aria-label="Hafiz Book Depo home">
             <img src="https://png.pngtree.com/png-vector/20240515/ourmid/pngtree-open-book-logo-png-image_12467719.png"
                 alt="">
-            <h1>HAFIZ</h1>
-            <h3>BOOK DEPO</h3>
-        </div>
+            <span class="brand-copy">
+                <span class="brand-name">HAFIZ</span>
+                <span class="brand-subtitle">BOOK DEPO</span>
+            </span>
+        </a>
 
-        <ul>
-            <li>Home</li>
-            <li>About Us</li>
-            <li>Books</li>
-            <li>Categories</li>
-            <li>Contact</li>
+        <ul class="nav-links" id="primary-navigation">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#benefits">About Us</a></li>
+            <li><a href="#books">Books</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#contact">Contact</a></li>
         </ul>
 
         <div class="navsearch">
 
-            <div class="searchbook">
-                <input type="text" placeholder="Search Books">
-                <i class="fa-solid fa-magnifying-glass"></i>
-            </div>
+            <label class="searchbook">
+                <input id="book-search" type="search" placeholder="Search books..." aria-label="Search books">
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            </label>
 
-            <div class="bars">
-                <a href="">
-                    <i class="fa-solid fa-bars"></i>
-                </a>
-            </div>
+            <button class="cart-button" type="button" aria-label="Cart, 0 items">
+                <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+                <span class="cart-label">Bag</span>
+                <span class="cart-count" aria-hidden="true">0</span>
+            </button>
+
+            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="primary-navigation">
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </button>
 
         </div>
 
@@ -56,22 +75,21 @@
 
     <!-- ================================================== HEADER ================================================== -->
 
-    <header>
+    <header id="home">
 
         <div class="librarypic">
             <div class="librarycolor">
 
                 <div class="hafizbookdepo">
 
-                    <h1 class="welcome">Welcome to</h1>
-                    <h1 class="book">HAFIZ</h1>
-                    <h1 class="depo">BOOK DEPO</h1>
+                    <p class="hero-eyebrow">Welcome to</p>
+                    <h1 class="hero-title">HAFIZ<br><em>BOOK DEPO</em></h1>
                     <div class="headerline"></div>
                     <p class="your">Your One Stop Destination For All Kind Of Books</p>
-                    <div class="explorebutton">
-                        <button>Explore Books</button>
-                        <i class="fa-solid fa-angle-right"></i>
-                    </div>
+                    <a class="explorebutton" href="#books">
+                        <span>Explore Books</span>
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
 
                 </div>
 
@@ -84,7 +102,7 @@
 
     <!-- ================================================== SECTION NO1 ================================================== -->
 
-    <section class="no1">
+    <section class="no1" id="benefits" aria-label="Shopping benefits">
 
         <div class="box" id="box1">
 
@@ -148,17 +166,19 @@
 
     <!-- ================================================== SECTION NO2 ================================================== -->
 
-    <section class="no2">
+    <section class="no2" id="arrivals">
 
         <div class="arrivals">
 
             <div class="new">
+                <p class="section-kicker">Fresh off the shelf</p>
                 <h1>New Arrivals</h1>
                 <p>Check out are latest books collection</p>
                 <div class="no2line"></div>
             </div>
 
-            <button>View All Books</button>
+            <a class="text-button" href="#books">View All Books <i class="fa-solid fa-arrow-right"
+                    aria-hidden="true"></i></a>
 
         </div>
 
@@ -168,7 +188,7 @@
 
     <!-- ================================================== SECTION NO3 ================================================== -->
 
-    <section class="no3">
+    <section class="no3" id="books" aria-label="New books">
 
         <div class="bookboc">
 
@@ -371,7 +391,8 @@
                     <h2>Up to</h2>
                     <h1>OFF <del>10%</del> <small> Now 15%</small></h1>
                     <h2>On Selected Books</h2>
-                    <button>Shop Now</button>
+                    <a class="shop-now" href="#books">Shop Now <i class="fa-solid fa-arrow-right"
+                            aria-hidden="true"></i></a>
                 </div>
             </div>
         </div>
@@ -382,7 +403,13 @@
 
     <!-- ================================================== SECTION NO5 ================================================== -->
 
-    <section class="no5">
+    <section class="no5" id="categories" aria-label="Stationery and school essentials">
+
+        <div class="category-intro">
+            <p class="section-kicker">For every bright idea</p>
+            <h2>School essentials, thoughtfully gathered.</h2>
+            <p>From the first sketch to the final exam, find the little things that make learning easier.</p>
+        </div>
 
         <div class="main">
 
@@ -528,7 +555,7 @@
 
     <!-- ================================================== SECTION NO7 ================================================== -->
 
-    <section class="no7">
+    <section class="no7" id="reviews">
 
         <h1>What Our Customery Say</h1>
 
@@ -652,7 +679,8 @@
         <h1>Subscribe to Our Newsletter</h1>
         <p>Get updates on new arrivals and excluslve offers.</p>
         <div class="emailsub">
-            <input type="text" class="email" placeholder="Enter your email" required>
+            <input type="email" class="email" placeholder="Enter your email" aria-label="Email address"
+                autocomplete="email" required>
             <button class="sub" type="submit">Subscribs</button>
         </div>
 
@@ -662,7 +690,7 @@
 
     <!-- ================================================== SECTION NO-10 ================================================== -->
 
-    <section class="no10">
+    <section class="no10" id="contact">
 
         <div class="links" id="links1">
 
@@ -692,12 +720,12 @@
             <h3>Quick Links</h3>
 
             <ul>
-                <li>Home</li>
-                <li>About Us</li>
-                <li>Books</li>
-                <li>Categories</li>
-                <li>New Arrivals</li>
-                <li>Contact</li>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#benefits">About Us</a></li>
+                <li><a href="#books">Books</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#arrivals">New Arrivals</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
 
         </div>
@@ -758,6 +786,194 @@
         </div>
 
     </section>
+
+    <button class="back-to-top" type="button" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+    </button>
+    <script>
+        (() => {
+            const root = document.documentElement;
+            const nav = document.querySelector(".site-nav");
+            const menuToggle = document.querySelector(".menu-toggle");
+            const navLinks = document.querySelector(".nav-links");
+            const searchInput = document.querySelector("#book-search");
+            const bookCards = [...document.querySelectorAll(".boc")];
+            const cartButton = document.querySelector(".cart-button");
+            const cartCount = document.querySelector(".cart-count");
+            const toast = document.querySelector(".interaction-toast");
+            const progress = document.querySelector(".scroll-progress");
+            const backToTop = document.querySelector(".back-to-top");
+            const lightbox = document.querySelector(".image-lightbox");
+            const lightboxImage = document.querySelector(".lightbox-image");
+            const lightboxCaption = document.querySelector(".lightbox-caption");
+            let cartItems = 0;
+            let toastTimer;
+            let scrollFrame = 0;
+
+            root.classList.add("js");
+            document.querySelectorAll(".bookpic img, .pencil img, .stationery img").forEach((image) => {
+                image.loading = "lazy";
+                image.decoding = "async";
+            });
+
+            const revealGroups = [
+                ".box", ".new", ".text-button", ".boc", ".selected", ".category-intro",
+                ".pencil", ".stationery", ".no7 h1", ".collection", ".no9 > *", ".links"
+            ];
+            const staggeredGroups = new Set([
+                ".box", ".boc", ".pencil", ".collection", ".links", ".no9 > *"
+            ]);
+
+            revealGroups.forEach((selector) => {
+                document.querySelectorAll(selector).forEach((element, index) => {
+                    element.dataset.reveal = "up";
+                    if (staggeredGroups.has(selector)) {
+                        element.style.setProperty("--reveal-delay", `${(index % 8) * 70}ms`);
+                    }
+                });
+            });
+
+            if ("IntersectionObserver" in window) {
+                const revealObserver = new IntersectionObserver((entries, observer) => {
+                    entries.forEach((entry) => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add("is-visible");
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.12, rootMargin: "0px 0px -36px 0px" });
+
+                document.querySelectorAll("[data-reveal]").forEach((element) => revealObserver.observe(element));
+
+                const sections = [...document.querySelectorAll("header[id], section[id], section#contact")];
+                const activeObserver = new IntersectionObserver((entries) => {
+                    entries.forEach((entry) => {
+                        if (!entry.isIntersecting) return;
+                        document.querySelectorAll(".nav-links a").forEach((link) => {
+                            const isActive = link.hash === `#${entry.target.id}`;
+                            link.classList.toggle("is-active", isActive);
+                            if (isActive) link.setAttribute("aria-current", "location");
+                            else link.removeAttribute("aria-current");
+                        });
+                    });
+                }, { rootMargin: "-25% 0px -65% 0px" });
+
+                sections.forEach((section) => activeObserver.observe(section));
+            } else {
+                document.querySelectorAll("[data-reveal]").forEach((element) => element.classList.add("is-visible"));
+            }
+
+            const updateScrollUI = () => {
+                const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+                const progressValue = scrollable > 0 ? window.scrollY / scrollable : 0;
+                progress.style.transform = `scaleX(${progressValue})`;
+                backToTop.classList.toggle("is-visible", window.scrollY > 560);
+                nav.classList.toggle("is-scrolled", window.scrollY > 12);
+                scrollFrame = 0;
+            };
+
+            window.addEventListener("scroll", () => {
+                if (!scrollFrame) scrollFrame = window.requestAnimationFrame(updateScrollUI);
+            }, { passive: true });
+            updateScrollUI();
+
+            menuToggle.addEventListener("click", () => {
+                const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+                menuToggle.setAttribute("aria-expanded", String(!isOpen));
+                menuToggle.setAttribute("aria-label", isOpen ? "Open navigation menu" : "Close navigation menu");
+                navLinks.classList.toggle("is-open", !isOpen);
+                menuToggle.querySelector("i").className = isOpen ? "fa-solid fa-bars" : "fa-solid fa-xmark";
+            });
+
+            navLinks.addEventListener("click", (event) => {
+                if (event.target.closest("a")) {
+                    navLinks.classList.remove("is-open");
+                    menuToggle.setAttribute("aria-expanded", "false");
+                    menuToggle.setAttribute("aria-label", "Open navigation menu");
+                    menuToggle.querySelector("i").className = "fa-solid fa-bars";
+                }
+            });
+
+            searchInput.addEventListener("input", () => {
+                const query = searchInput.value.trim().toLocaleLowerCase();
+                let visibleCount = 0;
+
+                bookCards.forEach((card) => {
+                    const matches = card.textContent.toLocaleLowerCase().includes(query);
+                    card.hidden = !matches;
+                    if (matches) visibleCount += 1;
+                });
+
+                let status = document.querySelector(".search-status");
+                if (!status) {
+                    status = document.createElement("p");
+                    status.className = "search-status";
+                    status.setAttribute("role", "status");
+                    status.setAttribute("aria-live", "polite");
+                    document.querySelector(".no3").prepend(status);
+                }
+                status.textContent = query && visibleCount === 0
+                    ? "No books match your search. Try another title."
+                    : query ? `${visibleCount} ${visibleCount === 1 ? "book" : "books"} found.` : "";
+                status.hidden = !query;
+                document.querySelector(".no3").classList.toggle("has-search-results", Boolean(query));
+            });
+
+            cartButton.addEventListener("click", () => {
+                toast.textContent = cartItems
+                    ? `${cartItems} ${cartItems === 1 ? "book" : "books"} in your bag.`
+                    : "Your bag is ready for a good read.";
+                toast.classList.add("is-visible");
+                window.clearTimeout(toastTimer);
+                toastTimer = window.setTimeout(() => toast.classList.remove("is-visible"), 2600);
+            });
+
+            document.querySelectorAll(".learner button").forEach((button) => {
+                button.addEventListener("click", () => {
+                    const bookName = button.closest(".boc").querySelector(".learner h2").textContent.trim();
+                    cartItems += 1;
+                    cartCount.textContent = String(cartItems);
+                    cartButton.setAttribute("aria-label", `Cart, ${cartItems} ${cartItems === 1 ? "item" : "items"}`);
+                    toast.textContent = `${bookName} added to your bag.`;
+                    toast.classList.add("is-visible");
+                    window.clearTimeout(toastTimer);
+                    toastTimer = window.setTimeout(() => toast.classList.remove("is-visible"), 2600);
+                });
+            });
+
+            const previewImages = document.querySelectorAll(".bookpic img, .pencil img, .stationery img");
+            const openPreview = (image) => {
+                const bookTitle = image.closest(".boc")?.querySelector(".learner h2")?.textContent.trim();
+                const caption = bookTitle || image.alt || "Hafiz Book Depo collection";
+                lightboxImage.src = image.currentSrc || image.src;
+                lightboxImage.alt = caption;
+                lightboxCaption.textContent = caption;
+                lightbox.showModal();
+            };
+
+            previewImages.forEach((image) => {
+                image.setAttribute("role", "button");
+                image.setAttribute("tabindex", "0");
+                image.setAttribute("aria-label", `Preview ${image.alt || "collection image"}`);
+                image.addEventListener("click", () => openPreview(image));
+                image.addEventListener("keydown", (event) => {
+                    if (event.key === "Enter" || event.key === " ") {
+                        event.preventDefault();
+                        openPreview(image);
+                    }
+                });
+            });
+
+            document.querySelector(".lightbox-close").addEventListener("click", () => lightbox.close());
+            lightbox.addEventListener("click", (event) => {
+                if (event.target === lightbox) lightbox.close();
+            });
+
+            backToTop.addEventListener("click", () => {
+                window.scrollTo({ top: 0, behavior: "smooth" });
+            });
+        })();
+    </script>
 
 
 </body>
